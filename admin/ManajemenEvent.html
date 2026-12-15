@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+        <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Manajemen Kegiatan</title>
+</head>
+
+<body class="bg-purple-black relative">
+
+<!-- Skeleton Loading -->
+
+<div id="skeletonloading" class="deks:flex w-full ">
+<!-- NavAwal -->
+
+<div class="relative w-8 ">
+<ul class="flex align-center justify-between list-none mr-6 deks:ml-8 pt-3 deks:hide bg-purple w-full fixed top-0 pt-6 pb-6">
+    <div class="flex align-center hover:cursor-pointer">
+    </div>
+</ul>
+
+<!-- NavAwal -->
+
+    <!-- NavSide -->
+
+<nav class="bg-purple-deep h-screen w-8 hide deks:block fixed top-0 "> 
+    <div class=" deks:hide cursor-pointer bg-purple w-3 h-3 rounded-full absolute text-white flex justify-center align-center -right-10 mt-7"> <p class="text-xxl">></p> </div>
+    <div  class="flex flex-col justify-between h-full">
+        <div>
+        <div class="text-white flex gap-3 pl-6 pr-6 pt-6">
+            <div class="flex align-center">
+            <div class="w-4 p-5 rounded-md bg-purple-black"></div>
+            </div>
+            <div class="flex justify-center flex-col ">
+            <h3 class="text-purple-black mt-1 bg-purple-black">Pemira Polbel</h3>
+            <p class="text-purple-black bg-purple-black">Navigasi</p>
+            </div>
+        </div>
+
+        <div class="border-b-2 border-b-2 ml-4 mr-4 pb-4 pt-6">
+            <ul class=" list-none mr-4 ml-1 flex flex-col gap-4">
+                <li class=" text-white bg-purple-black pl-2 pr-2 pt-3 pb-3 rounded-md ease-in-out duration-300"><a class=" text-decoration-none text-purple-black ease-in-out duration-300" href="">Beranda</a></li>
+                <li class=" text-white bg-purple-black pl-2 pr-2 pt-3 pb-3 rounded-md ease-in-out duration-300"><a class=" text-decoration-none text-purple-black " href="">Pilih</a></li>
+                <li class="text-white bg-purple-black  pl-2 pr-2 pt-3 pb-3 hover:rounded-md ease-in-out duration-300"><a class=" text-decoration-none text-purple-black " href="">Riwayat</a></li>
+            </ul>
+        </div>
+        </div>
+
+        <div class="text-white flex gap-3 pl-6 pr-6 pb-4">
+            <div class="flex align-center">
+            <div class="w-4 h-6 rounded-full bg-purple-black p-5"></div>
+            </div>
+            <div class="flex justify-center flex-col ">
+            <h4 class="text-purple-black mt-1 font-light bg-purple-black">Rakha Novemberlian</h4>
+            <p class="text-purple-black bg-purple-black text-md">25012014</p>
+            </div>
+        </div>
+    </div>
+</nav>
+</div>
+     <!-- NavSide -->
+
+<!-- Welcome Section -->
+<section class=" w-full h-screen flex justify-center align-center">
+    <div class="flex flex-col align-center w-full">
+<h1 class="font-light text-purple pl-3 pr-3 text-center bg-purple mr-6 ml-6" >Selamat Datang Rakha!</h1>
+<p class="text-purple pr-3 pl-3 text-center bg-purple mt-6 mr-6 ml-6">Klik Kunjungi Dibawah Ini Untuk Melihat Informasi</p>
+<button class="pt-2 pb-2 pl-2 pr-2 w-5 border-0 bg-purple rounded-md text-purple mt-6">Kunjungi</button>
+</div>
+</section>
+<!-- Welcome Section -->
+</div>
+<!-- Skeleton Loading -->
+
+
+
+<div id="kontenasli" class=" w-full hide flex-col ">
+<!-- NavAwal -->
+
+<div class="relative w-8 sticky top-0 w-full z-999">
+<ul id="navawal" class="flex align-center justify-between list-none mr-6 deks:ml-8 pt-3 deks:hide w-full fixed top-0 z-999">
+    <div id="toglenav" class="flex align-center hover:cursor-pointer">
+    <img src="../img/logoPolbel.png" alt="Logo-Politeknik Belitung" class="w-4 mr-3 ml-5 mt-3 mb-3">
+    <li class="text-white font-semi-bold deks:w-7">Pemira Polbel</li>
+    </div>
+</ul>
+
+<!-- NavAwal -->
+
+    <!-- NavSide -->
+
+<nav id="navside" class="bg-purple-deep h-screen w-8 hide deks:block absolute top-0 fixed z-999"> 
+    <div id="tutupnavside" class=" deks:hide cursor-pointer bg-purple w-3 h-3 rounded-full absolute text-white flex justify-center align-center -right-10 mt-7"> <p class="text-xxl">></p> </div>
+    <div  class="flex flex-col justify-between h-full">
+        <div>
+        <div id="judulnav" class="text-white flex gap-3 pl-6 pr-6 pt-6">
+            <div class="flex align-center">
+            <img class="w-4  border-2 p-2 rounded-md" src="../img/logoPolbel.png" alt="logopolbel">
+            </div>
+            <div class="flex justify-center flex-col ">
+            <h3 class="text-white mt-1">Pemira Polbel</h3>
+            <p class="text-white">Navigasi</p>
+            </div>
+        </div>
+
+        <div id="list-nav-container" class="border-b-2 border-b-2-white ml-4 mr-4 pb-4 pt-6">
+            <ul class=" list-none mr-4 ml-1 flex flex-col gap-4">
+                <a class="link-nav1 text-decoration-none text-white ease-in-out duration-300" href="DashboardAdmin.html"><li class="list-nav1 text-white hover:bg-white hover:text-purple-black pl-2 pr-2 pt-3 pb-3 rounded-md ease-in-out duration-300">Dashboard</li></a>
+                <a class="link-nav2 text-decoration-none text-white " href="ManajemenEvent.html"><li class="list-nav2 text-white hover:bg-white hover:text-purple-black pl-2 pr-2 pt-3 pb-3 hover:rounded-md ease-in-out duration-300">Manajemen Kegiatan</li></a>
+            </ul>
+        </div>
+        </div>
+
+        <div id="profilnav" class="text-white flex gap-3 pl-6 pr-6 pb-4">
+            <div class="flex align-center">
+            <img class="w-4 rounded-full" src="../img/profil.png" alt="profil-user">
+            </div>
+            <div class="flex justify-center flex-col ">
+            <h4 class="text-white mt-1 font-light">Admin</h4>
+            <p class="text-gray text-md">Admin 1</p>
+            </div>
+        </div>
+    </div>
+</nav>
+</div>
+     <!-- NavSide -->
+
+     <!-- crud -->
+
+     <section class="deks:ml-300 pb-6 ">
+        <div class="mt-10 deks:mt-6 w-full flex justify-center ">
+            <img class="w-5 rounded-full border-3 border-purple p-2" src="../img/logoPolbel.png" alt="logopolbel">
+        </div>
+
+<form action="" method="post">
+
+<!-- input tahun pemira -->
+
+        <div class="w-full flex mt-6">
+            <div class="relative w-full ml-6 mr-6 mt-3">
+            <input class="bg-purple-10 border-0 rounded-lg p-3 w-6 text-white pl-9 text-md outline-none" id="inputtahun" type="text" readonly>
+            <div class="ml-4 mt-3 absolute top-0 left-0">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="#9333EA" d="M1 4c0-1.1.9-2 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V4zm2 2v12h14V6H3zm2-6h2v2H5V0zm8 0h2v2h-2V0zM5 9h2v2H5V9zm0 4h2v2H5v-2zm4-4h2v2H9V9zm0 4h2v2H9v-2zm4-4h2v2h-2V9zm0 4h2v2h-2v-2z"/>
+        </svg>
+        </div>
+        </div>
+        </div>
+
+<!-- input tahun pemira -->
+
+<!-- input tanggal -->
+
+<div class="grid grid-template-col-3-w-40-10-40 mt-5 w-full gap-3  justify-between align-center deks:grid-template-col-3-w-40-5-40 ">
+
+<div class="ml-6">
+    <label id="labelpersiapan1" for="tanggal-persiapan1" class="text-white text-md "> Persiapan</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan1" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3 text-white text-md w-full cursor-pointer">
+</div>
+
+<div class="text-white text-xxl mt-7 text-center pt-2 ">-</div>
+
+<div class="mr-6">
+    <label id="labelpersiapan2" for="tanggal-persiapan2" class="text-white text-md "> Verifikasi</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan2" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3  text-white text-md w-full cursor-pointer">
+</div>
+
+</div>
+
+<div class="grid grid-template-col-3-w-40-10-40 mt-5 w-full gap-6 justify-between align-center deks:grid-template-col-3-w-40-5-40">
+
+<div class="ml-6">
+    <label id="labelpersiapan3" for="tanggal-persiapan3" class="text-white text-md "> Vote Mulai</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan3" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3 w-6 text-white text-md w-full cursor-pointer">
+</div>
+
+<div class="text-white text-xxl mt-7 text-center pt-2 ">-</div>
+
+<div class="mr-6">
+    <label id="labelpersiapan4" for="tanggal-persiapan4" class="text-white text-md "> Vote Selesai</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan4" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3 w-6 text-white text-md w-full cursor-pointer">
+</div>
+
+</div>
+
+<div class="grid grid-template-col-3-w-40-10-40 mt-5 w-full gap-6 justify-between align-center deks:grid-template-col-3-w-40-5-40">
+
+<div class="ml-6">
+    <label id="labelpersiapan5" for="tanggal-persiapan5" class="text-white text-md "> Kampanye</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan5" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3 w-6 text-white text-md w-full cursor-pointer">
+</div>
+
+<div class="text-white text-xxl mt-7 text-center pt-2 ">-</div>
+
+<div class="mr-6">
+    <label id="labelpersiapan6" for="tanggal-persiapan6" class="text-white text-md "> Penghitungan</label><br>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan6" class="mt-3 bg-purple-10 border-0 outline-none rounded-lg p-3 w-6 text-white text-md w-full cursor-pointer">
+</div>
+
+</div>
+
+<div class="grid grid-template-col-1 mt-5 w-full gap-6 justify-between align-center">
+
+<div class="ml-6 mr-6 flex flex-col">
+    <label id="labelpersiapan7" for="tanggal-persiapan7" class="text-white text-md "> Pengumuman</label>
+    <input type="date" name="tanggal-persiapan" id="tanggal-persiapan7" class="mt-4 bg-purple-10 border-0 outline-none rounded-lg p-3 w-6 text-white text-md w-full cursor-pointer">
+</div>
+
+</div>
+
+<!-- input tanggal -->
+
+<!-- radio banyaknya calon -->
+
+<div class="flex mt-3 flex-wrap">
+
+        <div class="ml-6 mt-5 flex flex-col gap-3 ">
+            <div class="flex">
+            <div id="urut-1" class="w-2 h-2 p-3 border-2 border-purple flex align-center justify-center text-purple rounded-full mr-3 text-sm cursor-pointer">1</div>
+            <input hidden type="radio" name="urut1" id="radio-urut1" >
+            <label for="radio-urut1" class="text-white text-md">1 Calon</label>
+            </div>
+        </div>
+
+        <div class="ml-6 mt-5 flex flex-col gap-3">
+            <div class="flex">
+            <div id="urut-2" class="w-2 h-2 p-3 border-2 border-purple flex align-center justify-center text-purple rounded-full mr-3 text-sm cursor-pointer">2</div>
+            <input hidden type="radio" name="urut1" id="radio-urut2" >
+            <label for="radio-urut2" class="text-white text-md">2 Calon</label>
+            </div>
+        </div>
+
+</div>
+
+<!-- radio banyaknya calon -->
+
+<!-- profil input kandidat -->
+
+<section id="containerinputprofil1" class="hide">
+
+<div class="deks:flex w-full">
+
+<div class="mt-6 pl-6 pr-6 flex flex-col deks:w-50">
+
+<h3 class="text-white mb-6">Kandidat 1</h3>
+   <p class="text-white mb-3">Foto Kandidat 1</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputfoto1" type="file">
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputnama1" type="text" placeholder="Nama Kandidat 1">
+    <div class="relative">
+    <svg class="absolute top-0 right-0 mt-3 mr-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="none" stroke="#fffafa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 13l3 3m0 0l3-3m-3 3V8m9 4a9 9 0 1 0-18 0a9 9 0 0 0 18 0Z"/></svg>
+    <select class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none cursor-pointer" name="" id="">
+    <option hidden value="">Pilih Jurusan</option>
+    <option  class="text-purple" value="Manajemen Informatika">Manajemen Informatika</option>
+    <option class="text-purple" value="Usaha Perjalanan Wisata">Usaha Perjalanan Wisata</option>
+    <option class="text-purple" value="Manajemen Administrasi">Manajemen Administrasi</option>
+    </select>
+    </div>
+
+</div>
+
+<div class="mt-6 pl-6 pr-6 flex flex-col deks:w-50">
+
+<h3 class="text-white mb-6">Wakil Kandidat 1</h3>
+   <p class="text-white mb-3">Foto Wakil Kandidat 1</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputwakilfoto1" type="file">
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputnamawakil1" type="text" placeholder="Nama Wakil Kandidat 1">
+    <div class="relative">
+    <svg class="absolute top-0 right-0 mt-3 mr-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="none" stroke="#fffafa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 13l3 3m0 0l3-3m-3 3V8m9 4a9 9 0 1 0-18 0a9 9 0 0 0 18 0Z"/></svg>
+    <select class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none cursor-pointer" name="" id="">
+    <option hidden value="">Pilih Jurusan</option>
+    <option  class="text-purple" value="Manajemen Informatika">Manajemen Informatika</option>
+    <option class="text-purple" value="Usaha Perjalanan Wisata">Usaha Perjalanan Wisata</option>
+    <option class="text-purple" value="Manajemen Administrasi">Manajemen Administrasi</option>
+    </select>
+    </div>
+
+</div>
+
+</div>
+
+<div class=" w-full pl-6 pr-6 mt-6">
+    <p class="text-white mb-3">Foto Kandidat & Wakil 1 ( 1 Frame )</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputfoto1" type="file">
+</div>
+
+<div class="deks:flex w-full">
+
+<div class=" pl-6 pr-6 flex flex-col gap-6 w-full deks:w-50">
+
+<h3 class="text-white">Kontak Kandidat 1</h3>
+
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="#9333EA" d="M19 14.5v-9c0-.83-.67-1.5-1.5-1.5H3.49c-.83 0-1.5.67-1.5 1.5v9c0 .83.67 1.5 1.5 1.5H17.5c.83 0 1.5-.67 1.5-1.5zm-1.31-9.11c.33.33.15.67-.03.84L13.6 9.95l3.9 4.06c.12.14.2.36.06.51c-.13.16-.43.15-.56.05l-4.37-3.73l-2.14 1.95l-2.13-1.95l-4.37 3.73c-.13.1-.43.11-.56-.05c-.14-.15-.06-.37.06-.51l3.9-4.06l-4.06-3.72c-.18-.17-.36-.51-.03-.84s.67-.17.95.07l6.24 5.04l6.25-5.04c.28-.24.62-.4.95-.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputemail1" type="email" placeholder="Email Kandidat 1">
+</div>          
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1536 1536"><path fill="#9333EA" d="M1024 768q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181zm138 0q0 164-115 279t-279 115t-279-115t-115-279t115-279t279-115t279 115t115 279zm108-410q0 38-27 65t-65 27t-65-27t-27-65t27-65t65-27t65 27t27 65zM768 138q-7 0-76.5-.5t-105.5 0t-96.5 3t-103 10T315 169q-50 20-88 58t-58 88q-11 29-18.5 71.5t-10 103t-3 96.5t0 105.5t.5 76.5t-.5 76.5t0 105.5t3 96.5t10 103T169 1221q20 50 58 88t88 58q29 11 71.5 18.5t103 10t96.5 3t105.5 0t76.5-.5t76.5.5t105.5 0t96.5-3t103-10t71.5-18.5q50-20 88-58t58-88q11-29 18.5-71.5t10-103t3-96.5t0-105.5t-.5-76.5t.5-76.5t0-105.5t-3-96.5t-10-103T1367 315q-20-50-58-88t-88-58q-29-11-71.5-18.5t-103-10t-96.5-3t-105.5 0t-76.5.5zm768 630q0 229-5 317q-10 208-124 322t-322 124q-88 5-317 5t-317-5q-208-10-322-124T5 1085q-5-88-5-317t5-317q10-208 124-322T451 5q88-5 317-5t317 5q208 10 322 124t124 322q5 88 5 317z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputinstagram1" type="text" placeholder="Instagram Kandidat 1">
+</div> 
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="#9333EA" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputtiktok1" type="text" placeholder="Tiktok Kandidat 1">
+</div> 
+            
+</div>
+
+
+<div class=" pl-6 pr-6 flex flex-col gap-6 w-full deks:w-50">
+
+<h3 class="text-white mt-6 deks:mt-0">Kontak Wakil Kandidat 1</h3>
+
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="#9333EA" d="M19 14.5v-9c0-.83-.67-1.5-1.5-1.5H3.49c-.83 0-1.5.67-1.5 1.5v9c0 .83.67 1.5 1.5 1.5H17.5c.83 0 1.5-.67 1.5-1.5zm-1.31-9.11c.33.33.15.67-.03.84L13.6 9.95l3.9 4.06c.12.14.2.36.06.51c-.13.16-.43.15-.56.05l-4.37-3.73l-2.14 1.95l-2.13-1.95l-4.37 3.73c-.13.1-.43.11-.56-.05c-.14-.15-.06-.37.06-.51l3.9-4.06l-4.06-3.72c-.18-.17-.36-.51-.03-.84s.67-.17.95.07l6.24 5.04l6.25-5.04c.28-.24.62-.4.95-.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputemailwakil1" type="email" placeholder="Email Wakil Kandidat 1">
+</div>          
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1536 1536"><path fill="#9333EA" d="M1024 768q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181zm138 0q0 164-115 279t-279 115t-279-115t-115-279t115-279t279-115t279 115t115 279zm108-410q0 38-27 65t-65 27t-65-27t-27-65t27-65t65-27t65 27t27 65zM768 138q-7 0-76.5-.5t-105.5 0t-96.5 3t-103 10T315 169q-50 20-88 58t-58 88q-11 29-18.5 71.5t-10 103t-3 96.5t0 105.5t.5 76.5t-.5 76.5t0 105.5t3 96.5t10 103T169 1221q20 50 58 88t88 58q29 11 71.5 18.5t103 10t96.5 3t105.5 0t76.5-.5t76.5.5t105.5 0t96.5-3t103-10t71.5-18.5q50-20 88-58t58-88q11-29 18.5-71.5t10-103t3-96.5t0-105.5t-.5-76.5t.5-76.5t0-105.5t-3-96.5t-10-103T1367 315q-20-50-58-88t-88-58q-29-11-71.5-18.5t-103-10t-96.5-3t-105.5 0t-76.5.5zm768 630q0 229-5 317q-10 208-124 322t-322 124q-88 5-317 5t-317-5q-208-10-322-124T5 1085q-5-88-5-317t5-317q10-208 124-322T451 5q88-5 317-5t317 5q208 10 322 124t124 322q5 88 5 317z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputinstagramwakil1" type="text" placeholder="Instagram Wakil Kandidat 1">
+</div> 
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="#9333EA" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputtiktokwakil1" type="text" placeholder="Tiktok Wakil Kandidat 1">
+</div> 
+
+</div>
+
+</div>
+
+<div class="pl-6 pr-6 flex flex-col gap-6 mt-6">
+
+<h3 class="text-white">Visi Misi Kandidat 1</h3>
+
+    <textarea class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none" name="" id="" placeholder="Visi"></textarea>
+    <textarea class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none" name="" id="" placeholder="Misi"></textarea>
+    <div class="relative w-full">
+            <input class="bg-purple-10 border-0 rounded-lg p-3 w-7 text-white pl-9 text-md outline-none focus:border-3-purple" id="inputslogan1" type="text" placeholder="Slogan">
+            <svg class="absolute top-0 left-0 mt-3 ml-3" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="#9333EA" d="M144 64c0-8.8 7.2-16 16-16s16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16v104c0 31.3-20 58-48 67.9c-9.6 3.4-16 12.5-16 22.6V488c0 13.3 10.7 24 24 24s24-10.7 24-24V370.2c38-20.1 64-60.1 64-106.2V160c0-35.3-28.7-64-64-64c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 288 64c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 224 32c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 160 0c-35.3 0-64 28.7-64 64v64.3c-11.7 7.4-22.5 16.4-32 26.9l17.8 16.1L64 155.2l-9.4 10.5C40 181.8 32 202.8 32 224.6v12.8c0 49.6 24.2 96.1 64.8 124.5l13.8-19.7l-13.8 19.7l8.9 6.2c6.9 4.8 14.4 8.6 22.3 11.3V488c0 13.3 10.7 24 24 24s24-10.7 24-24V359.9c0-12.6-9.8-23.1-22.4-23.9c-7.3-.5-14.3-2.9-20.3-7.1l-13.1 18.7l13.1-18.7l-8.9-6.2C96.6 303.1 80 271.3 80 237.4v-12.8c0-9.9 3.7-19.4 10.3-26.8l9.4-10.5c3.8-4.2 7.9-8.1 12.3-11.6V208c0 8.8 7.2 16 16 16s16-7.2 16-16z"/></svg>
+        </svg>
+</div>
+
+</section>
+
+<section id="containerinputprofil2" class="hide">
+
+<div class="deks:flex w-full">
+
+<div class="mt-6 pl-6 pr-6 flex flex-col deks:w-50">
+
+<h3 class="text-white mb-6">Kandidat 2</h3>
+   <p class="text-white mb-3">Foto Kandidat 2</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputfoto2" type="file">
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputnama2" type="text" placeholder="Nama Kandidat 2">
+    <div class="relative">
+    <svg class="absolute top-0 right-0 mt-3 mr-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="none" stroke="#fffafa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 13l3 3m0 0l3-3m-3 3V8m9 4a9 9 0 1 0-18 0a9 9 0 0 0 18 0Z"/></svg>
+    <select class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none cursor-pointer" name="" id="">
+    <option hidden value="">Pilih Jurusan</option>
+    <option  class="text-purple" value="Manajemen Informatika">Manajemen Informatika</option>
+    <option class="text-purple" value="Usaha Perjalanan Wisata">Usaha Perjalanan Wisata</option>
+    <option class="text-purple" value="Manajemen Administrasi">Manajemen Administrasi</option>
+    </select>
+    </div>
+
+</div>
+
+<div class="mt-6 pl-6 pr-6 flex flex-col deks:w-50">
+
+<h3 class="text-white mb-6">Wakil Kandidat 2</h3>
+   <p class="text-white mb-3">Foto Wakil Kandidat 2</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputwakilfoto2" type="file">
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputnamawakil2" type="text" placeholder="Nama Wakil Kandidat 2">
+    <div class="relative">
+    <svg class="absolute top-0 right-0 mt-3 mr-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="none" stroke="#fffafa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 13l3 3m0 0l3-3m-3 3V8m9 4a9 9 0 1 0-18 0a9 9 0 0 0 18 0Z"/></svg>
+    <select class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none cursor-pointer" name="" id="">
+    <option hidden value="">Pilih Jurusan</option>
+    <option  class="text-purple" value="Manajemen Informatika">Manajemen Informatika</option>
+    <option class="text-purple" value="Usaha Perjalanan Wisata">Usaha Perjalanan Wisata</option>
+    <option class="text-purple" value="Manajemen Administrasi">Manajemen Administrasi</option>
+    </select>
+    </div>
+
+</div>
+
+</div>
+
+<div class=" w-full pl-6 pr-6 mt-6">
+    <p class="text-white mb-3">Foto Kandidat & Wakil 2 ( 1 Frame )</p>
+   <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none mb-6" id="inputfoto1" type="file">
+</div>
+
+<div class="deks:flex w-full">
+
+<div class=" pl-6 pr-6 flex flex-col gap-6 w-full deks:w-50">
+
+<h3 class="text-white">Kontak Kandidat 2</h3>
+
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="#9333EA" d="M19 14.5v-9c0-.83-.67-1.5-1.5-1.5H3.49c-.83 0-1.5.67-1.5 1.5v9c0 .83.67 1.5 1.5 1.5H17.5c.83 0 1.5-.67 1.5-1.5zm-1.31-9.11c.33.33.15.67-.03.84L13.6 9.95l3.9 4.06c.12.14.2.36.06.51c-.13.16-.43.15-.56.05l-4.37-3.73l-2.14 1.95l-2.13-1.95l-4.37 3.73c-.13.1-.43.11-.56-.05c-.14-.15-.06-.37.06-.51l3.9-4.06l-4.06-3.72c-.18-.17-.36-.51-.03-.84s.67-.17.95.07l6.24 5.04l6.25-5.04c.28-.24.62-.4.95-.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputemail1" type="email" placeholder="Email Kandidat 2">
+</div>          
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1536 1536"><path fill="#9333EA" d="M1024 768q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181zm138 0q0 164-115 279t-279 115t-279-115t-115-279t115-279t279-115t279 115t115 279zm108-410q0 38-27 65t-65 27t-65-27t-27-65t27-65t65-27t65 27t27 65zM768 138q-7 0-76.5-.5t-105.5 0t-96.5 3t-103 10T315 169q-50 20-88 58t-58 88q-11 29-18.5 71.5t-10 103t-3 96.5t0 105.5t.5 76.5t-.5 76.5t0 105.5t3 96.5t10 103T169 1221q20 50 58 88t88 58q29 11 71.5 18.5t103 10t96.5 3t105.5 0t76.5-.5t76.5.5t105.5 0t96.5-3t103-10t71.5-18.5q50-20 88-58t58-88q11-29 18.5-71.5t10-103t3-96.5t0-105.5t-.5-76.5t.5-76.5t0-105.5t-3-96.5t-10-103T1367 315q-20-50-58-88t-88-58q-29-11-71.5-18.5t-103-10t-96.5-3t-105.5 0t-76.5.5zm768 630q0 229-5 317q-10 208-124 322t-322 124q-88 5-317 5t-317-5q-208-10-322-124T5 1085q-5-88-5-317t5-317q10-208 124-322T451 5q88-5 317-5t317 5q208 10 322 124t124 322q5 88 5 317z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputinstagram1" type="text" placeholder="Instagram Kandidat 2">
+</div> 
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="#9333EA" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputtiktok1" type="text" placeholder="Tiktok Kandidat 2">
+</div> 
+            
+</div>
+
+
+<div class=" pl-6 pr-6 flex flex-col gap-6 w-full deks:w-50">
+
+<h3 class="text-white  mt-6 deks:mt-0">Kontak Wakil Kandidat 2</h3>
+
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="#9333EA" d="M19 14.5v-9c0-.83-.67-1.5-1.5-1.5H3.49c-.83 0-1.5.67-1.5 1.5v9c0 .83.67 1.5 1.5 1.5H17.5c.83 0 1.5-.67 1.5-1.5zm-1.31-9.11c.33.33.15.67-.03.84L13.6 9.95l3.9 4.06c.12.14.2.36.06.51c-.13.16-.43.15-.56.05l-4.37-3.73l-2.14 1.95l-2.13-1.95l-4.37 3.73c-.13.1-.43.11-.56-.05c-.14-.15-.06-.37.06-.51l3.9-4.06l-4.06-3.72c-.18-.17-.36-.51-.03-.84s.67-.17.95.07l6.24 5.04l6.25-5.04c.28-.24.62-.4.95-.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputemailwakil1" type="email" placeholder="Email Wakil Kandidat 2">
+</div>          
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1536 1536"><path fill="#9333EA" d="M1024 768q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181zm138 0q0 164-115 279t-279 115t-279-115t-115-279t115-279t279-115t279 115t115 279zm108-410q0 38-27 65t-65 27t-65-27t-27-65t27-65t65-27t65 27t27 65zM768 138q-7 0-76.5-.5t-105.5 0t-96.5 3t-103 10T315 169q-50 20-88 58t-58 88q-11 29-18.5 71.5t-10 103t-3 96.5t0 105.5t.5 76.5t-.5 76.5t0 105.5t3 96.5t10 103T169 1221q20 50 58 88t88 58q29 11 71.5 18.5t103 10t96.5 3t105.5 0t76.5-.5t76.5.5t105.5 0t96.5-3t103-10t71.5-18.5q50-20 88-58t58-88q11-29 18.5-71.5t10-103t3-96.5t0-105.5t-.5-76.5t.5-76.5t0-105.5t-3-96.5t-10-103T1367 315q-20-50-58-88t-88-58q-29-11-71.5-18.5t-103-10t-96.5-3t-105.5 0t-76.5.5zm768 630q0 229-5 317q-10 208-124 322t-322 124q-88 5-317 5t-317-5q-208-10-322-124T5 1085q-5-88-5-317t5-317q10-208 124-322T451 5q88-5 317-5t317 5q208 10 322 124t124 322q5 88 5 317z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputinstagramwakil1" type="text" placeholder="Instagram Wakil Kandidat 2">
+</div> 
+<div class="relative">
+    <svg class="absolute top-0 left-0 mt-3 ml-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="#9333EA" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07z"/></svg>
+    <input class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none pl-9" id="inputtiktokwakil1" type="text" placeholder="Tiktok Wakil Kandidat 2">
+</div> 
+
+</div>
+
+</div>
+
+<div class="pl-6 pr-6 flex flex-col gap-6 mt-6">
+
+<h3 class="text-white">Visi Misi Kandidat 2</h3>
+
+    <textarea class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none" name="" id="" placeholder="Visi"></textarea>
+    <textarea class="focus:border-3-purple bg-purple-10 border-0 rounded-lg p-3 w-full text-white text-md outline-none" name="" id="" placeholder="Misi"></textarea>
+    <div class="relative w-full">
+            <input class="bg-purple-10 border-0 rounded-lg p-3 w-7 text-white pl-9 text-md outline-none focus:border-3-purple" id="inputslogan1" type="text" placeholder="Slogan">
+            <svg class="absolute top-0 left-0 mt-3 ml-3" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="#9333EA" d="M144 64c0-8.8 7.2-16 16-16s16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16c0 9.1 5.1 17.4 13.3 21.5s17.9 3.2 25.1-2.3c2.7-2 6-3.2 9.6-3.2c8.8 0 16 7.2 16 16v104c0 31.3-20 58-48 67.9c-9.6 3.4-16 12.5-16 22.6V488c0 13.3 10.7 24 24 24s24-10.7 24-24V370.2c38-20.1 64-60.1 64-106.2V160c0-35.3-28.7-64-64-64c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 288 64c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 224 32c-2.8 0-5.6.2-8.3.5A63.83 63.83 0 0 0 160 0c-35.3 0-64 28.7-64 64v64.3c-11.7 7.4-22.5 16.4-32 26.9l17.8 16.1L64 155.2l-9.4 10.5C40 181.8 32 202.8 32 224.6v12.8c0 49.6 24.2 96.1 64.8 124.5l13.8-19.7l-13.8 19.7l8.9 6.2c6.9 4.8 14.4 8.6 22.3 11.3V488c0 13.3 10.7 24 24 24s24-10.7 24-24V359.9c0-12.6-9.8-23.1-22.4-23.9c-7.3-.5-14.3-2.9-20.3-7.1l-13.1 18.7l13.1-18.7l-8.9-6.2C96.6 303.1 80 271.3 80 237.4v-12.8c0-9.9 3.7-19.4 10.3-26.8l9.4-10.5c3.8-4.2 7.9-8.1 12.3-11.6V208c0 8.8 7.2 16 16 16s16-7.2 16-16z"/></svg>
+        </svg>
+</div>
+
+</section>
+
+<!-- profil input kandidat -->
+
+
+</form>
+     </section>
+
+          <!-- crud -->
+
+</div>
+
+<script src="../js/ManajemenEvent.js"></script>
+</body>
+</html>
